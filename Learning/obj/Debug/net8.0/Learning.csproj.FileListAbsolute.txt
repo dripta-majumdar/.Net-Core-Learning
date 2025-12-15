@@ -1,0 +1,14 @@
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\obj\Debug\net8.0\Learning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\obj\Debug\net8.0\Learning.AssemblyInfoInputs.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\obj\Debug\net8.0\Learning.AssemblyInfo.cs
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\obj\Debug\net8.0\Learning.csproj.CoreCompileInputs.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\bin\Debug\net8.0\Learning.exe
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\bin\Debug\net8.0\Learning.deps.json
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\bin\Debug\net8.0\Learning.runtimeconfig.json
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\bin\Debug\net8.0\Learning.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\bin\Debug\net8.0\Learning.pdb
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\obj\Debug\net8.0\Learning.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\obj\Debug\net8.0\refint\Learning.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\obj\Debug\net8.0\Learning.pdb
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\obj\Debug\net8.0\Learning.genruntimeconfig.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Learning\obj\Debug\net8.0\ref\Learning.dll

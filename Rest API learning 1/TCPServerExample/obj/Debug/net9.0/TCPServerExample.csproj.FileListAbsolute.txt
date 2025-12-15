@@ -1,0 +1,14 @@
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\bin\Debug\net9.0\TCPServerExample.exe
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\bin\Debug\net9.0\TCPServerExample.deps.json
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\bin\Debug\net9.0\TCPServerExample.runtimeconfig.json
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\bin\Debug\net9.0\TCPServerExample.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\bin\Debug\net9.0\TCPServerExample.pdb
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\obj\Debug\net9.0\TCPServerExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\obj\Debug\net9.0\TCPServerExample.AssemblyInfoInputs.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\obj\Debug\net9.0\TCPServerExample.AssemblyInfo.cs
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\obj\Debug\net9.0\TCPServerExample.csproj.CoreCompileInputs.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\obj\Debug\net9.0\TCPServerExample.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\obj\Debug\net9.0\refint\TCPServerExample.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\obj\Debug\net9.0\TCPServerExample.pdb
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\obj\Debug\net9.0\TCPServerExample.genruntimeconfig.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPServerExample\obj\Debug\net9.0\ref\TCPServerExample.dll

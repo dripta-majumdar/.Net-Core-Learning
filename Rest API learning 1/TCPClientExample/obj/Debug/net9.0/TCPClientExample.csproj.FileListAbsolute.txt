@@ -1,0 +1,14 @@
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\bin\Debug\net9.0\TCPClientExample.exe
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\bin\Debug\net9.0\TCPClientExample.deps.json
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\bin\Debug\net9.0\TCPClientExample.runtimeconfig.json
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\bin\Debug\net9.0\TCPClientExample.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\bin\Debug\net9.0\TCPClientExample.pdb
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\obj\Debug\net9.0\TCPClientExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\obj\Debug\net9.0\TCPClientExample.AssemblyInfoInputs.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\obj\Debug\net9.0\TCPClientExample.AssemblyInfo.cs
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\obj\Debug\net9.0\TCPClientExample.csproj.CoreCompileInputs.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\obj\Debug\net9.0\TCPClientExample.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\obj\Debug\net9.0\refint\TCPClientExample.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\obj\Debug\net9.0\TCPClientExample.pdb
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\obj\Debug\net9.0\TCPClientExample.genruntimeconfig.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Rest API learning 1\TCPClientExample\obj\Debug\net9.0\ref\TCPClientExample.dll

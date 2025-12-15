@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|c:\\users\\dripta majumdar\\onedrive - efkon india pvt. ltd\\desktop\\.net learning\\rest api learning 1\\middlewareexample\\custommiddleware\\hellocustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|solutionrelative:custommiddleware\\hellocustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|c:\\users\\dripta majumdar\\onedrive - efkon india pvt. ltd\\desktop\\.net learning\\rest api learning 1\\middlewareexample\\middlewareexample.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|solutionrelative:middlewareexample.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|c:\\users\\dripta majumdar\\onedrive - efkon india pvt. ltd\\desktop\\.net learning\\rest api learning 1\\middlewareexample\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|c:\\users\\dripta majumdar\\onedrive - efkon india pvt. ltd\\desktop\\.net learning\\rest api learning 1\\middlewareexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|c:\\users\\dripta majumdar\\onedrive - efkon india pvt. ltd\\desktop\\.net learning\\rest api learning 1\\middlewareexample\\custommiddleware\\mycustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF1B29F5-7E55-4E44-B7CB-0E220B2B32EC}|MiddlewareExample.csproj|solutionrelative:custommiddleware\\mycustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T01:24:37.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HelloCustomMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\CustomMiddleware\\HelloCustomMiddleware.cs",
+              "RelativeDocumentMoniker": "CustomMiddleware\\HelloCustomMiddleware.cs",
+              "ToolTip": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\CustomMiddleware\\HelloCustomMiddleware.cs",
+              "RelativeToolTip": "CustomMiddleware\\HelloCustomMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:30:35.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MiddlewareExample",
+              "DocumentMoniker": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\MiddlewareExample.csproj",
+              "RelativeDocumentMoniker": "MiddlewareExample.csproj",
+              "ToolTip": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\MiddlewareExample.csproj",
+              "RelativeToolTip": "MiddlewareExample.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-06T14:51:21.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyCustomMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\CustomMiddleware\\MyCustomMiddleware.cs",
+              "RelativeDocumentMoniker": "CustomMiddleware\\MyCustomMiddleware.cs",
+              "ToolTip": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\CustomMiddleware\\MyCustomMiddleware.cs",
+              "RelativeToolTip": "CustomMiddleware\\MyCustomMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:11:08.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Rest API learning 1\\MiddlewareExample\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T11:47:17.035Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

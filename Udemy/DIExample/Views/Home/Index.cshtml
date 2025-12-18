@@ -1,0 +1,16 @@
+﻿@model IEnumerable<string> // IEnumerable is the parent interface of the list class
+@{
+    ViewBag.Title = "Home Page";
+}
+<h1>Cities</h1>
+<ul class="list">
+    @foreach(string city in Model)
+    {
+    <li>@city</li>
+        
+    }
+</ul>
+
+<div>@ViewBag.InstanceId_CitiesService1</div>
+<div>@ViewBag.InstanceId_CitiesService2</div>
+<div>@ViewBag.InstanceId_CitiesService3</div>

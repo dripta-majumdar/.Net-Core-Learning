@@ -1,0 +1,12 @@
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\bin\Debug\net9.0\ServiceContracts.deps.json
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\bin\Debug\net9.0\ServiceContracts.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\bin\Debug\net9.0\ServiceContracts.pdb
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\obj\Debug\net9.0\ServiceContracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\obj\Debug\net9.0\ServiceContracts.AssemblyInfoInputs.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\obj\Debug\net9.0\ServiceContracts.AssemblyInfo.cs
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\obj\Debug\net9.0\ServiceContracts.csproj.CoreCompileInputs.cache
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\obj\Debug\net9.0\ServiceContracts.sourcelink.json
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\obj\Debug\net9.0\ServiceContracts.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\obj\Debug\net9.0\refint\ServiceContracts.dll
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\obj\Debug\net9.0\ServiceContracts.pdb
+C:\Users\DRIPTA MAJUMDAR\OneDrive - EFKON INDIA Pvt. Ltd\Desktop\.net Learning\Udemy\ServiceContracts\obj\Debug\net9.0\ref\ServiceContracts.dll

@@ -1,11 +1,49 @@
 {
   "version": 3,
   "targets": {
-    "net9.0": {}
+    "net9.0": {
+      "ServiceContracts/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/ServiceContracts.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ServiceContracts.dll": {}
+        }
+      },
+      "Services/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "ServiceContracts": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Services.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Services.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "ServiceContracts/1.0.0": {
+      "type": "project",
+      "path": "../ServiceContracts/ServiceContracts.csproj",
+      "msbuildProject": "../ServiceContracts/ServiceContracts.csproj"
+    },
+    "Services/1.0.0": {
+      "type": "project",
+      "path": "../Services/Services.csproj",
+      "msbuildProject": "../Services/Services.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net9.0": []
+    "net9.0": [
+      "ServiceContracts >= 1.0.0",
+      "Services >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\DRIPTA MAJUMDAR\\.nuget\\packages\\": {},
@@ -38,7 +76,14 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Udemy\\ServiceContracts\\ServiceContracts.csproj": {
+              "projectPath": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Udemy\\ServiceContracts\\ServiceContracts.csproj"
+            },
+            "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Udemy\\Services\\Services.csproj": {
+              "projectPath": "C:\\Users\\DRIPTA MAJUMDAR\\OneDrive - EFKON INDIA Pvt. Ltd\\Desktop\\.net Learning\\Udemy\\Services\\Services.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
